@@ -1,0 +1,25 @@
+variable,type,unite_format,description,source_A,source_B,source_C
+id_patient,texte,-,Identifiant unique du patient,id,patient,id_patient
+date_entree,date,AAAA-MM-JJ,Date d'admission,date_adm,admit,date_entree
+date_sortie,date,AAAA-MM-JJ,Date de sortie,date_dis,discharge,date_sortie
+duree_sejour,décimal,jours,Durée de séjour,los,stay_days,duree
+age,entier,années,Âge,age,age,age
+poids_kg,décimal,kg,Poids,weight,weight_lb,poids
+taille_cm,entier,cm,Taille,height_m,height_cm,taille
+imc,décimal,kg/m²,IMC = poids / taille² (calculé),calculé,calculé,calculé
+tabac,entier,0/1,Fumeur,smoker,smoking,tabac
+diabete,entier,0/1,Diabète,diabetes,diab,diabete
+hta,entier,0/1,Hypertension artérielle,hypertension,htn,hta
+reanimation,entier,0/1,Passage en réanimation,icu,icu,reanimation
+rehosp_30j,entier,0/1,Réhospitalisation à 30 jours,readmit30,readmission,rehosp_30j
+deces,entier,0/1,Décès à l'hôpital,death,mortality,deces
+pas,décimal,mmHg,Pression artérielle systolique,sbp,blood_pressure,pas
+creatinine_umol_l,décimal,µmol/L,Créatinine (convertie depuis mg/dL),creatinine,creat,creatininémie
+crp,décimal,mg/L,Protéine C-réactive,crp,CRP,CRP
+diag_E11,entier,0/1,Diagnostic : code CIM-10 E11 (diabète de type 2) présent,diag,diagnosis,diag
+diag_I10,entier,0/1,Diagnostic : code CIM-10 I10 (hypertension) présent,diag,diagnosis,diag
+sexe_F,entier,0/1,One-hot du sexe : femme,gender,gender,sexe
+sexe_M,entier,0/1,One-hot du sexe : homme,gender,gender,sexe
+hopital_A,entier,0/1,One-hot de l'hôpital : A (colonne ajoutée),calculé,calculé,calculé
+hopital_B,entier,0/1,One-hot de l'hôpital : B (colonne ajoutée),calculé,calculé,calculé
+hopital_C,entier,0/1,One-hot de l'hôpital : C (colonne ajoutée),calculé,calculé,calculé
